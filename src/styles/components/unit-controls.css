@@ -1,0 +1,11 @@
+.unit-controls {
+  display: flex;
+  
+  & > * {
+    display: inline-block;
+  }
+
+  & > *:first-child {
+    margin-inline-end: var(--space-xs);
+  }
+}

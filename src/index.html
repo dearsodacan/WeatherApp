@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main>
+      <div class="app-block">
+        <form id="weather-form-id" class="weather-form" novalidate>
+          <label for="location">
+            <input
+              type="text"
+              id="location"
+              placeholder="Enter a location"
+            />
+            <span id="prompt-feedback"></span>
+          </label>
+
+          <div class="unit-controls">
+            <label for="us-unit-radio">
+              <input
+                type="radio"
+                name="unit-group"
+                id="us-unit-radio"
+                checked
+                value="us"
+              />US
+            </label>
+
+            <label for="uk-unit-radio">
+              <input
+                type="radio"
+                name="unit-group"
+                id="uk-unit-radio"
+                value="uk"
+              />UK
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="btn weather-feedback"
+            id="submit-btn"
+          >
+            Search
+          </button>
+        </form>
+
+        <span class="weather-desc" id="weather-desc-id">
+          Description: <span>none</span>
+        </span>
+      </div>
+    </main>
+  </body>
+</html>

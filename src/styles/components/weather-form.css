@@ -1,0 +1,8 @@
+.weather-form {
+  display: flex;
+  flex-flow: column nowrap;
+
+  & + * {
+   margin-block-start: var(--space-2xs); 
+  }
+}
