@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunknpm_base=self.webpackChunknpm_base||[]).push([[909],{909(e,n,s){function t(e,n){e.textContent=n.days[0].description}s.d(n,{apiDescAsTextContent:()=>t})}}]);
+//# sourceMappingURL=909.main.js.map
