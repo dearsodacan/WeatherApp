@@ -31,6 +31,7 @@ async function fetchData(location, unit) {
   return processData(response);
 }
 async function processData(response) {
+  performance.mark('fetch-end');
   return await response.json();
 }
 

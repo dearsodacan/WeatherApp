@@ -13,6 +13,7 @@ form.addEventListener('submit', async (event) => {
     return setCustomReport(locationInput, 'Missing value');
   }
 
+  performance.mark('fetch-start');
   const weatherData = await fetchDataSafely(
     locationInput.value,
     unitGroup.value,
@@ -20,10 +21,17 @@ form.addEventListener('submit', async (event) => {
 
   feedbackSpan.textContent = !weatherData ? 'Location is not found' : '';
 
-  const descSpan = document.querySelector('#weather-desc-id');
-  const { apiDescAsTextContent } = await import('./apiDescAsTextContent.js');
+  const fetchDurationSpan = document.querySelector('#fetch-duration > span');
+  fetchDurationSpan.textContent = performance.measure(
+    'fetch-duration',
+    'fetch-start',
+    'fetch-end',
+  ).duration + ' ms';
+
+  const descSpan = document.querySelector('#weather-desc-id > span');
+  const { apiDescAsTextContent } =
+    await import('./apiDescAsTextContent.js');
   apiDescAsTextContent(descSpan, weatherData);
-  
 });
 
 function setCustomReport(element, message) {
